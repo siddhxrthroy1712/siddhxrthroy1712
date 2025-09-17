@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Siddarth Roy  
 
-<!--
-**siddhxrthroy1712/siddhxrthroy1712** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a **4th year Computer Science student**.  
+🌱 Curious learner who loves exploring new ideas.  
+✨ Interested in technology, creativity, and building meaningful things.  
+💡 Believe in constant growth and innovation.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 A Little About Me  
+
+- 📖 Final-year CSE student  
+- 🎯 Always eager to learn and try new things  
+- 🌍 Passionate about making a positive impact  
+- 🎨 Outside of tech, I enjoy reading, music, and exploring new places
+  
+---
+
+⭐️ *“Keep learning, keep growing.”*  
